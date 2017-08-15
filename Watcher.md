@@ -1,4 +1,4 @@
-# A.Watcher
+# `A.Watcher` extends `EventEmitter`
 
 ### Events
 #### `settingsEnter`
