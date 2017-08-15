@@ -1,4 +1,4 @@
-# `A.Watcher` extends `EventEmitter`
+# `AFWatcher` extends `EventEmitter`
 
 ### Events
 #### `settingsEnter`
