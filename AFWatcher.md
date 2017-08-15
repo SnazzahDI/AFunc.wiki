@@ -23,10 +23,7 @@ Fired when the user opens a popout of a user.
 
 | Property | Type | Description |
 |----------|------|-------------|
-| props | Object | The properties of the popout. |
-| props.user | ?DiscordUser | The user that is shown in the popout. Only shows in a guild context. |
-| props.guild | ?DiscordGuild | The guild that is shown in the popout. Only shows in a guild context. |
-| props.userId | DiscordGuild | The ID of the user that is shown in the popout. |
+| props | [[PopoutProperties|typedefs#popoutproperties]] | The properties of the popout. |
 
 #### `userModal`
 Fired when the user opens a popout of a user.
