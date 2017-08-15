@@ -4,18 +4,18 @@
 
 | Property | Type | Description |
 |----------|------|-------------|
-| dom | DOMElementRevolable | The element to utilize in this class. |
-| parentdom | DOMElementRevolable | The parent to the element. |
+| dom | [[DOMElementRevolable|typedefs#domelementsresolvable]] | The element to utilize in this class. |
+| parentdom | [[DOMElementRevolable|typedefs#domelementsresolvable]] | The parent to the element. |
 
 ### Functions
-#### `tooltip`
+#### `tooltip` *-> [AFuncClass](#afuncclass)*
 Adds a Discord-like tooltip to the element.
 
 | Property | Type | Description |
 |----------|------|-------------|
 | direction | String | The direction of the tooltip. Can be either `top`, `bottom`, `left` or `right` |
 | text | String | the Text to show in the tooltip. |
-| options | TooltipOptions | The options for the tooltip. *(Optional)* |
+| options | [[TooltipOptions|typedefs#tooltipoptions]] | The options for the tooltip. *(Optional)* |
 
-#### `unbindTooltip`
+#### `unbindTooltip` *-> [AFuncClass](#afuncclass)*
 Removes the tooltip from the element.
