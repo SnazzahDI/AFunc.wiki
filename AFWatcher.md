@@ -6,14 +6,14 @@ Fired when the user enters settings.
 
 | Property | Type | Description |
 |----------|------|-------------|
-| type | String | the type of settings it is either `user` or `guild`. |
+| type | String | The type of settings it is either `user` or `guild`. |
 
 #### `settingsTab`
 Fired when the user switches tabs in settings.
 
 | Property | Type | Description |
 |----------|------|-------------|
-| tab | String | the text of the tab that was selected. |
+| tab | String | The text of the tab that was selected. |
 
 #### `settingsExit`
 Fired when the user exits the settings menu.
@@ -23,24 +23,24 @@ Fired when the user opens a popout of a user.
 
 | Property | Type | Description |
 |----------|------|-------------|
-| props | Object | the properties of the popout. |
-| props.user | ?DiscordUser | the user that is shown in the popout. Only shows in a guild context. |
-| props.guild | ?DiscordGuild | the guild that is shown in the popout. Only shows in a guild context. |
-| props.userId | DiscordGuild | the ID of the user that is shown in the popout. |
+| props | Object | The properties of the popout. |
+| props.user | ?DiscordUser | The user that is shown in the popout. Only shows in a guild context. |
+| props.guild | ?DiscordGuild | The guild that is shown in the popout. Only shows in a guild context. |
+| props.userId | DiscordGuild | The ID of the user that is shown in the popout. |
 
 #### `userModal`
 Fired when the user opens a popout of a user.
 
 | Property | Type | Description |
 |----------|------|-------------|
-| user | DiscordUser | the user that is shown in the modal. |
+| user | DiscordUser | The user that is shown in the modal. |
 
 #### `imageModal`
 Fired when the user opens an image modal.
 
 | Property | Type | Description |
 |----------|------|-------------|
-| url | String | the url of the image being shown. |
+| url | String | The URL of the image being shown. |
 
 #### `rtcConnection`
 Fired when the user opens the RTC connection popout.
