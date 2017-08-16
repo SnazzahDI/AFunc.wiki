@@ -39,6 +39,13 @@ Fired when the user opens an image modal.
 |----------|------|-------------|
 | url | String | The URL of the image being shown. |
 
+#### `inviteModal`
+Fired when the user opens an instant invite modal.
+
+| Property | Type | Description |
+|----------|------|-------------|
+| url | String | The URL of the invite being shown. |
+
 #### `rtcConnection`
 Fired when the user opens the RTC connection popout.
 
@@ -59,3 +66,6 @@ Fired when the user opens the guild join/create modal.
 
 #### `quickSwitcher`
 Fired when the user opens the quickswitcher.
+
+#### `nitroModal`
+Fired when the user opens the Discord Nitro payment modal.
