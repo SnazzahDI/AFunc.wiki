@@ -18,16 +18,6 @@
 | content | String, [HTMLElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement), Array <[HTMLElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement)> | The content in the dialog |
 | buttons | [DialogButton](#dialogbutton), Array <[DialogButton](#dialogbutton)> | The buttons after the dialog |
 
-### DialogOptions
-
-| Property | Type | Description |
-|----------|------|-------------|
-| style | String | The style of the style of the tooltip, can be `error`, `warning`, `success` or `normal`. |
-| sanitize | Boolean | Thether or not to sanitize the text within the tooltip. *(Optional, default to true)* |
-| title | String | The title to the dialog |
-| content | String, [HTMLElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement), Array <[HTMLElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement)> | The content in the dialog |
-| buttons | [DialogButton](#dialogbutton), Array <[DialogButton](#dialogbutton)> | The buttons after the dialog |
-
 ### DialogButton
 
 | Property | Type | Description |
