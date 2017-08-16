@@ -4,14 +4,14 @@
 #### `settingsEnter`
 Fired when the user enters settings.
 
-| Property | Type | Description |
+| Arguments | Type | Description |
 |----------|------|-------------|
 | type | String | The type of settings it is either `user` or `guild`. |
 
 #### `settingsTab`
 Fired when the user switches tabs in settings.
 
-| Property | Type | Description |
+| Arguments | Type | Description |
 |----------|------|-------------|
 | tab | String | The text of the tab that was selected. |
 
@@ -21,28 +21,28 @@ Fired when the user exits the settings menu.
 #### `userPopout`
 Fired when the user opens a popout of a user.
 
-| Property | Type | Description |
+| Arguments | Type | Description |
 |----------|------|-------------|
 | props | [[PopoutProperties|typedefs#popoutproperties]] | The properties of the popout. |
 
 #### `userModal`
 Fired when the user opens a popout of a user.
 
-| Property | Type | Description |
+| Arguments | Type | Description |
 |----------|------|-------------|
 | user | DiscordUser | The user that is shown in the modal. |
 
 #### `imageModal`
 Fired when the user opens an image modal.
 
-| Property | Type | Description |
+| Arguments | Type | Description |
 |----------|------|-------------|
 | url | String | The URL of the image being shown. |
 
 #### `inviteModal`
 Fired when the user opens an instant invite modal.
 
-| Property | Type | Description |
+| Arguments | Type | Description |
 |----------|------|-------------|
 | url | String | The URL of the invite being shown. |
 
