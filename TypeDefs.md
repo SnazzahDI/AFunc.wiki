@@ -5,16 +5,36 @@
 | Property | Type | Description |
 |----------|------|-------------|
 | style | String | The style of the style of the tooltip, can be `error`, `warning`, `success` or `normal`. |
-| sanitize | Boolean | Thether or not to sanitize the text within the tooltip. *(Optional)* |
+| sanitize | Boolean | Thether or not to sanitize the text within the tooltip. *(Optional, defaults to true)* |
 | className | Boolean | A custom class name given to the tooltip. *(Optional)* |
 
-### PopoutProperties
+### DialogOptions
 
 | Property | Type | Description |
 |----------|------|-------------|
-| user | ?[DiscordUser](#discorduser) | The user that is shown in the popout. Only shows in a guild context. |
-| guild | ?[DiscordGuild](#discordguild) | The guild that is shown in the popout. Only shows in a guild context. |
-| userId | [DiscordGuild](#discordguild) | The ID of the user that is shown in the popout. |
+| style | String | The style of the style of the tooltip, can be `error`, `warning`, `success` or `normal`. |
+| sanitize | Boolean | Thether or not to sanitize the text within the tooltip. *(Optional, default to true)* |
+| title | String | The title to the dialog |
+| content | String, [HTMLElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement), Array <[HTMLElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement)> | The content in the dialog |
+| buttons | [DialogButton](#dialogbutton), Array <[DialogButton](#dialogbutton)> | The buttons after the dialog |
+
+### DialogOptions
+
+| Property | Type | Description |
+|----------|------|-------------|
+| style | String | The style of the style of the tooltip, can be `error`, `warning`, `success` or `normal`. |
+| sanitize | Boolean | Thether or not to sanitize the text within the tooltip. *(Optional, default to true)* |
+| title | String | The title to the dialog |
+| content | String, [HTMLElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement), Array <[HTMLElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement)> | The content in the dialog |
+| buttons | [DialogButton](#dialogbutton), Array <[DialogButton](#dialogbutton)> | The buttons after the dialog |
+
+### DialogButton
+
+| Property | Type | Description |
+|----------|------|-------------|
+| text | String | The text inside the button. |
+| style | String | The style of the button. Can either be `default`, `outline`. *(Optional, defaults to `default`)* |
+| onClick | Function, String | The callback when the button is clicked. If this is a string, it can only be `close` which closes the modal. *(Optional, defaults to `close`)* |
 
 ### DOMElementRevolable
 Can be one of these things:
